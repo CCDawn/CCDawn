@@ -5,7 +5,7 @@
 
 <p align="center"><strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a></p>
 
-I build **local-first software** for the devices I use every day. Most of my work starts on the desktop and follows me to my phone.
+Hi, I’m Calvin. I sat down to fix one rounded corner. That was three hours ago.
 
 ## What I’m building
 
