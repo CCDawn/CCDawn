@@ -1,81 +1,33 @@
-<p align="center">
-  <img src="banner.svg" alt="CalvinDawn — local-first AI agent workbench" width="880" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Building+Vibelution+%E2%80%94+a+local-first+AI+agent+workbench;AI+toolchains+%C2%B7+developer+experience;local-first+desktop+software+%26+HarmonyOS+bridges&font=Fira%20Code&size=18&color=2F81F7&center=true&vCenter=true&width=620&height=50&duration=4000&pause=1000&repeat=true" alt="Typing SVG" />
-</p>
-
-## About
-
-- Building **Vibelution**, a local-first AI agent workbench: research teams that plan, build and review together, plus a finance agent and virtual human companions — in one Electron desktop app.
-- Working across the stack: Python services and agent orchestration on the backend, TypeScript + React + Electron on the frontend.
-- Most of my projects run locally or talk only to my own devices — local-first is the common thread.
-- Also building for HarmonyOS: [harmony-codex](https://github.com/CCDawn/harmony-codex) and [pc-touchpad](https://github.com/CCDawn/pc-touchpad) connect phones and PCs directly over LAN.
-
-## 🚀 Projects
-
-- **[Vibelution](https://github.com/CCDawn/Vibelution)** — Local-first AI agent workbench (Electron + Python): research teams that plan, build and review together, a finance agent, and virtual human companions. My flagship project.
-- **[Codex-Dynamic-Skin](https://github.com/CCDawn/Codex-Dynamic-Skin)** — Themes, static & live wallpapers for the Codex desktop app, with an exclusive default-wallpaper mode.
-- **[briefbound-skills](https://github.com/CCDawn/briefbound-skills)** — Agent skill pack for coding, research and review workflows, with a Briefbound Router entry point.
-- **[vera20k-superai](https://github.com/CCDawn/vera20k-superai)** — Super AI plugin for VERA20k: a stronger, human-style computer opponent, written in Rust.
-- **[harmony-codex](https://github.com/CCDawn/harmony-codex)** — Continue desktop Codex tasks from HarmonyOS phones, foldables and tablets: sessions, messages, approvals and quota, over LAN or an optional relay.
-- **[pc-touchpad](https://github.com/CCDawn/pc-touchpad)** — Turn a HarmonyOS phone into an Apple-style trackpad for Windows PCs: LAN WSS auth, semantic gesture protocol, whitelisted SendInput.
-- More: **[An-Intelligent-Investment-Agent](https://github.com/CCDawn/An-Intelligent-Investment-Agent)** — financial RAG question-answering over company annual reports (hybrid retrieval + query routing).
-
-## 🛠 Skills
-
-[![My Skills](https://skillicons.dev/icons?i=py,ts,js,react,electron,nodejs,rust,cs,git,tailwind&perline=10)](https://skillicons.dev)
-
-## 📊 GitHub Stats
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=CCDawn&theme=dark_github&show_icons=true&hide_border=true" />
-  <img src="https://github-stats-extended.vercel.app/api?username=CCDawn&theme=light_github&show_icons=true&hide_border=true" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <img src="./banner.svg" width="100%" alt="CalvinDawn · @CCDawn">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=CCDawn&layout=compact&theme=dark_github&hide_border=true" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CCDawn&layout=compact&theme=light_github&hide_border=true" alt="Top languages" />
-</picture>
+<p align="center"><strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a></p>
 
-## 📈 Growth
+I build **local-first software** for the devices I use every day. Most of my work starts on the desktop and follows me to my phone.
 
-<a href="https://www.star-history.com/?repos=CCDawn%2FVibelution&type=Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=CCDawn/Vibelution&type=Date&theme=dark" />
-    <img src="https://api.star-history.com/svg?repos=CCDawn/Vibelution&type=Date" alt="Star History Chart" />
-  </picture>
-</a>
+## What I’m building
 
-## ⏰ Coding Habits
+### <img src="./icons/agents.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;[Vibelution](https://github.com/CCDawn/Vibelution)
 
-![](./profile-metrics/habits.svg)
+My main project is a desktop app for teams of AI agents. Give them a research question, follow their plan, and review their findings in one place. Built with Python, React, and Electron.
 
-*Rendered daily by [lowlighter/metrics](https://github.com/lowlighter/metrics) via GitHub Actions.*
+### <img src="./icons/wallpaper.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;[Codex Dynamic Skin](https://github.com/CCDawn/Codex-Dynamic-Skin)
 
-## 🏙 3D Contributions
+A way to make Codex feel like your own desktop. Set a still image or a live wallpaper, then tune the panels separately so the conversation stays readable. [Browse the gallery →](https://github.com/CCDawn/Codex-Dynamic-Skin/blob/main/docs/showcase.en.md)
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
-    <img src="./profile-3d-contrib/profile-green.svg" alt="3D contribution graph" width="720" />
-  </picture>
-</p>
+### <img src="./icons/phone.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;[Harmony Codex](https://github.com/CCDawn/harmony-codex)
 
-*Generated daily by [yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) via GitHub Actions.*
+Leave a task running on your computer. Read the next message, send a reply, or approve a step from a HarmonyOS phone, foldable, or tablet.
 
-## 🐍 Contribution Snake
+## More projects
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CCDawn/CCDawn/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/CCDawn/CCDawn/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="720" />
-  </picture>
-</p>
-
-*The contribution snake, regenerated daily by [Platane/snk](https://github.com/Platane/snk) via GitHub Actions.*
+- [PC Touchpad](https://github.com/CCDawn/pc-touchpad) turns a HarmonyOS phone into a wireless trackpad for Windows.
+- [Briefbound Skills](https://github.com/CCDawn/briefbound-skills) gives coding agents reusable workflows for research, implementation, and review.
+- [VERA20k Super AI](https://github.com/CCDawn/vera20k-superai) is my Rust plugin for a more human-like opponent in [VERA20k](https://github.com/YuriPlanet/vera20k).
+- [Investment Agent](https://github.com/CCDawn/An-Intelligent-Investment-Agent) answers questions across company annual reports using hybrid search.
 
 ---
 
-Want to get in touch? Open an issue on [Vibelution](https://github.com/CCDawn/Vibelution/issues).
+<p align="center"><a href="https://github.com/CCDawn?tab=repositories">All repositories</a> · <a href="./profile-3d-contrib/profile-night-view.svg">3D activity</a> · <a href="https://raw.githubusercontent.com/CCDawn/CCDawn/output/github-contribution-grid-snake.svg">Contribution snake</a> · <a href="https://github.com/CCDawn/Vibelution/issues">Vibelution feedback</a></p>
